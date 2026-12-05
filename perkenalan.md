@@ -14,21 +14,21 @@
 
 ## 1. Tentang Aku
 
-- **Nama lengkap:** rizal
-- **Nama panggilan:** rejul
-- **Kampus / Jurusan:** ...
-- **Angkatan:** ...
-- **Asal / domisili:** ...
+- **Nama lengkap:** Fazli Al Ghiffari Indrawan
+- **Nama panggilan:** Pazli
+- **Kampus / Jurusan:** UPNVYK/Informatika
+- **Angkatan:** 2026
+- **Asal / domisili:** Medan, Sumatera Utara
 
 ## 2. Akun
 
-- **Username GitHub:** ...
-- **Email yang dipakai di GitHub:** ...
-- **LinkedIn / Instagram (opsional):** ...
+- **Username GitHub:** fraudtocom2
+- **Email yang dipakai di GitHub:** fazli.indrawan2009@gmail.com
+- **LinkedIn / Instagram (opsional):** @fazlikeselekbatu
 
 ## 3. Fun Fact Tentang Aku
 
-...
+gasuka kopi pahit tapi sukanya kopi yang rasanya asem
 
 ---
 
